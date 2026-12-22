@@ -721,7 +721,7 @@
   const TEXT = [
     "Sắp đến ngày lễ giáng sinh, trời đã bắt đầu lạnh rùi em nhớ mặc áo ấm vào nhaaaaa ♡!",
     "Gửi tới em một vài lời chúc nho nhỏ. Chúc em có một giáng sinh an lành, ấm áp, ngập tràn những yêu thương và cùng những điều hạnh phúc nhất. Mong em sẽ luôn nở nụ cười xinh trên môi, và mong rằng những điều tốt đẹp sẽ đến bên em nha.",
-    "GIÁNG SINH VUI VẺ NHÉ REDX",
+    "GIÁNG SINH VUI VẺ NHÉ",
   ];
   const outs = ["t1", "t2", "t3"].map($);
   let typeTimer = 0;
