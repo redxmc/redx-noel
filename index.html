@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Thiệp Noel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Itim&family=Quicksand:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <audio
+      id="bgm"
+      src="./audio/11e9290989941418ddcc576bd8186b43.m4a"
+      loop
+      preload="auto"
+    ></audio>
+    <!-- ===== WEBSITE GIÁNG SINH CHÍNH (ẩn cho tới khi nhập đúng pass) ===== -->
+    <main id="app" class="app" aria-hidden="true">
+      <canvas id="scene"></canvas>
+
+      <div id="card" class="card-wrap" aria-hidden="true">
+        <div class="card-back"></div>
+        <div class="card">
+          <div class="clip"></div>
+          <div class="tape"><span>♥</span></div>
+          <div class="holes"></div>
+          <h1 class="card-title">
+            merry christmas <span class="emo">🥰</span>
+          </h1>
+          <p id="t1" class="card-p"></p>
+          <p id="t2" class="card-p"></p>
+          <p id="t3" class="card-sign"></p>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===== MÀN HÌNH KHÓA (màn hình đầu tiên) ===== -->
+    <section id="lock" class="lock" role="dialog" aria-label="Nhập mật khẩu">
+      <canvas id="lockSnow"></canvas>
+      <div class="hills" aria-hidden="true"></div>
+
+      <div id="panel" class="panel">
+        <h2 class="panel-title">Nhập pass nha</h2>
+
+        <div id="dots" class="dots" aria-label="Mật khẩu 4 chữ số">
+          <i></i><i></i><i></i><i></i>
+        </div>
+        <p id="msg" class="msg" aria-live="polite">&nbsp;</p>
+
+        <div id="pad" class="pad">
+          <button type="button" data-k="1">1</button>
+          <button type="button" data-k="2">2</button>
+          <button type="button" data-k="3">3</button>
+          <button type="button" data-k="4">4</button>
+          <button type="button" data-k="5">5</button>
+          <button type="button" data-k="6">6</button>
+          <button type="button" data-k="7">7</button>
+          <button type="button" data-k="8">8</button>
+          <button type="button" data-k="9">9</button>
+          <span></span>
+          <button type="button" data-k="0">0</button>
+          <button type="button" data-k="del" class="del" aria-label="Xóa">
+            ✕
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
